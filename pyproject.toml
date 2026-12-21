@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ats-jobs-salary-normalizer"
+version = "0.2.0"
+description = "Zero-dependency Python library and CLI for normalizing multi-currency compensation bands from Greenhouse, Lever, and Ashby job feeds into annual USD."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+authors = [{name = "devtino2605"}]
+keywords = ["ats", "greenhouse", "lever", "ashby", "salary", "data-cleaning", "etl"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Information Analysis",
+]
+
+[tool.setuptools]
+py-modules = ["ats_normalizer"]
+
+[project.scripts]
+ats-salary-normalize = "ats_normalizer:main"
