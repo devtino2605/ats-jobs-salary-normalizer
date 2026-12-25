@@ -62,7 +62,10 @@ python -m unittest discover -s tests -v
 
 ## Related Datasets & Bundles
 
-Pre-cleaned multi-ATS benchmark snapshots and companion developer utilities are available at https://indieforge-store.hoaicoder0503.workers.dev.
+Companion developer utilities and standalone packs are available on the [IndieForge Store](https://indieforge-store.hoaicoder0503.workers.dev) with instant USDC (Base / Polygon / Arbitrum) or direct PayPal USD (`hoaicalm@gmail.com`) checkout:
+
+- **Storefront Catalog (USDC & PayPal USD):** [https://indieforge-store.hoaicoder0503.workers.dev](https://indieforge-store.hoaicoder0503.workers.dev)
+- **Direct PayPal Support (`hoaicalm@gmail.com`):** Available for instant USD checkout on all IndieForge packs ($4.74–$11.40).
 
 ## License
 
